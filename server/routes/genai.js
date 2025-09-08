@@ -1,11 +1,6 @@
-// const express = require("express");
 import express from "express";
 const routes = express.Router();
 
-// const ChatGoogleGenerativeAI = require("@langchain/community/chat_models/google_genai");
-// const ChatPromptTemplate = require("@langchain/core/prompts");
-// const RunnableWithMessageHistory = require("@langchain/core/runnables");
-// const InMemoryChatMessageHistory = require("@langchain/core/chat_history");
 
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 import { ChatPromptTemplate } from "@langchain/core/prompts";
@@ -17,7 +12,7 @@ const messageHistories = new Map();
 // Create Gemini Chat model
 const model = new ChatGoogleGenerativeAI({
   model: "gemini-2.0-flash",
-  apiKey: "AIzaSyAQcQlPhbQuk5-TKQCbd1lLl3qtyZnnNZo",
+  apiKey: "YOUR_API_KEY",
 });
 
 // System + Human prompt
